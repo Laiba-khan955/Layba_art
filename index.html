@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layba | Artist Portfolio</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS File Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="navbar">
+            <a href="#home" class="logo">Layba's Art</a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#videos" class="nav-link">Videos</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+                </div>
+                <button class="theme-toggle" id="theme-toggle"><i class="fas fa-moon"></i></button>
+                <i class="fas fa-bars hamburger" id="hamburger"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section id="home">
+        <div class="hero-img-container">
+            <img src="ti.jpg" alt="Layba" class="hero-img">
+        </div>
+        <div class="hero-text">
+            <h1>Hi, I'm <span>Layba</span><br>Artist & Visual Creator</h1>
+            <p>Specializing in fine art sketching, vibrant paintings, and elegant calligraphy. Welcome to my creative portfolio.</p>
+            <a href="#gallery" class="btn-primary">View My Work</a>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery">
+        <h2 class="section-title">Art Gallery</h2>
+        <div class="gallery-grid" id="gallery-container">
+            <!-- Images JavaScript se automatic load hongi -->
+        </div>
+    </section>
+
+    <!-- LIGHTBOX FOR BIG IMAGE VIEW -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightbox-close">&times;</span>
+        <img src="" alt="Big Artwork" class="lightbox-img" id="lightbox-img">
+    </div>
+
+    <!-- VIDEOS SECTION -->
+    <section id="videos">
+        <h2 class="section-title">Creative Process</h2>
+        <div class="video-grid" id="video-container">
+            <!-- Videos JavaScript se load hongi -->
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <img src="wolff.jpg" alt="About Layba" class="about-img">
+        <div class="about-text">
+            <h2 style="font-size: 2rem; margin-bottom: 15px;">Behind The Canvas</h2>
+            <p>Hello! I am Layba, a passionate artist dedicated to expressing human emotions and visual harmony through sketches, acrylic paintings, and calligraphy.</p>
+            <p>Art has been my way of capturing moments and details that words often miss. Through this portfolio, I share my journey, experiments, and process with you.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Let's Create Together</h3>
+                <p>Available for custom commissions, art inquiries, or general collaborations.</p>
+                <div class="email-box">
+                    <i class="fas fa-envelope"></i>
+                    <span>layba.art@gmail.com</span>
+                </div>
+            </div>
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message Sent Successfully!');">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea rows="4" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- JavaScript File Link -->
+    <script src="script.js"></script>
+</body>
+</html>
